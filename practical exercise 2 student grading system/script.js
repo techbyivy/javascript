@@ -25,6 +25,10 @@ function calculateGrade() {
         alert("Marks out of range!!")
         return;
     }
+    //Checking if the name is a string
+/*studentName.addEventListener(`input`,()=>{
+    studentName.value=studentName.value.replace(/[0-9]/g,'');
+});
     /**
      * 0-49 => not yet 
      * 50 - 60 => competent
@@ -42,9 +46,6 @@ function calculateGrade() {
     } else {
         alert(`${studentName} is a Master`)
     }
-
-
-
 
 
 }
