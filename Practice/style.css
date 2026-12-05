@@ -1,3 +1,7 @@
 *{
     background-color: brown;
+    box-sizing:border-box;
+    margin:0;   /*space OUTSIDE an element, between its border and its neighbors */
+    padding:0;   /*space INSIDE an element, between its content and its border*/
+    
 }

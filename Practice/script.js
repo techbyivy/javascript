@@ -9,13 +9,13 @@ for (let i = 1; i <= 20; i++) {
     }
 }
 
-let total = 0;
+/*let total = 0;
 
 for (let i = 1; i <= 10; i++) {
     total = total + i;
 }
 
-console.log("The sum is: " + total);
+console.log("The sum is: " + total);*/
 
 /*function addNumbers(a, b) {
     let result = a + b;
@@ -82,13 +82,15 @@ message.remove();                     // the element removes itself
 container.removeChild(paragraph);     // removed through its parent
 
 //ARRAYS SHORT NOTES
-let marks = [75, 45, 89, 60];
+/*let marks = [75, 45, 89, 60];
 console.log(marks.length);                // 4
 console.log(marks[marks.length - 1]);     // 60 (the last item)
 
 let marks = [75, 45, 89];
 marks[1] = 55;  //changing items
 console.log(marks);   // [75, 55, 89]
+*/
+
 
 /*Adding and removing: four methods, two ends
 
@@ -134,3 +136,17 @@ fruits.includes("banana");   // true
 fruits.includes("grape");    // false
 fruits.indexOf("orange");    // 2
 fruits.indexOf("grape");     // -1 (missing)
+
+//Object
+const student = {
+    name: "John Mwangi",
+    age: 22,
+    course: "Software Development",
+    email: "john@gmail.com"
+}
+{name:"Vivie Kimathi",
+    age: 25,
+    course: "Web development",
+    email:"vivie@gmail.com"
+};
+console.log(student);
